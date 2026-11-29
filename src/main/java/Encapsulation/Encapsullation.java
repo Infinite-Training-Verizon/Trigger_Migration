@@ -11,6 +11,8 @@ public class Encapsullation {
         System.out.println(student.getName());
         System.out.println(student.getAge());
         System.out.println(student.getAge());
-
+         student.setClassName("Geomentry");
+         String className=student.getClassName();
+        System.out.println(className);
     }
 }

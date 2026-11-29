@@ -8,7 +8,7 @@ public class SetGet {
 
         // Setter for name
         public void setName(String name) {
-            if (this.name == null) {
+            if (this.name!= null) {
                this.name = name;
             } else {
                 this.name = this.name + " " + name;
