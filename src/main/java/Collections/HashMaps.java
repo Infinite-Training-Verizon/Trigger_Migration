@@ -8,11 +8,16 @@ public class HashMaps {
         HashMap<String ,Integer> hm = new HashMap<String ,Integer>();
             hm.put("FirstName", 24);
             hm.put("SecondName", 25);
-            if(hm.containsKey("FirstName")) {
+            hm.put("ThirdName", 26);
+            hm.put("FourthName", 27);
+
+            if(hm.containsKey("FirstNams")) {
                 for (String key : hm.keySet()) {
                     System.out.println(key);
-
                 }
+            }else{
+                System.out.println(hm);
+                }
+
             }
         }
-    }
