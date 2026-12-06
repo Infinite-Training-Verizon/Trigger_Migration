@@ -9,6 +9,6 @@ public class Hashset {
         hs.add("SecondName");
         hs.add("thirdName");
         hs.add("thirdName");
-        System.out.println(hs);
+        hs.forEach(result -> System.out.println(result));
     }
 }
